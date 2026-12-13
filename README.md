@@ -7,10 +7,11 @@
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-00ff41?style=flat-square)](LICENSE)
 [![Site](https://img.shields.io/badge/site-attcommunity.xyz-00ff41?style=flat-square)](https://attcommunity.xyz)
 [![GitHub](https://img.shields.io/badge/GitHub-ATT--Community-00ff41?style=flat-square&logo=github)](https://github.com/ATT-Community)
-[![Fluxer](https://img.shields.io/badge/Fluxer-entrar-00ff41?style=flat-square)](https://fluxer.gg/yy6SRDqI)
+[![Fluxer](https://img.shields.io/badge/Fluxer-entrar-00ff41?style=flat-square)](https://attcommunity.xyz/#entrar)
+[![Git](https://img.shields.io/badge/Git-git.attcommunity.xyz-00ff41?style=flat-square&logo=forgejo)](https://git.attcommunity.xyz)
 [![PRs bem-vindos](https://img.shields.io/badge/PRs-bem--vindos-00ff41?style=flat-square)](#-como-contribuir)
 
-[Site](https://attcommunity.xyz) · [Organização no GitHub](https://github.com/ATT-Community) · [Servidor no Fluxer](https://fluxer.gg/yy6SRDqI)
+[Site](https://attcommunity.xyz) · [Organização no GitHub](https://github.com/ATT-Community) · [Nosso Git](https://git.attcommunity.xyz) · [Servidor no Fluxer](https://attcommunity.xyz/#entrar)
 
 </div>
 
@@ -76,7 +77,7 @@ Contribuições são muito bem-vindas — de um erro de digitação a uma seçã
 - Escreva o conteúdo em **português**, com linguagem acolhedora.
 
 Tem uma ideia maior ou ficou com dúvida? Abra uma [issue](https://github.com/ATT-Community/SiteATT/issues)
-ou chame a gente no [Fluxer](https://fluxer.gg/yy6SRDqI).
+ou chame a gente no [Fluxer](https://attcommunity.xyz/#entrar).
 
 ## 🌐 Deploy
 
@@ -89,7 +90,7 @@ Por ser um único HTML, ele também roda em qualquer hospedagem estática
 ## 🔐 Segurança
 
 Encontrou uma vulnerabilidade no site ou na infraestrutura? **Não abra uma issue pública.**
-Fale com a equipe em privado pelo [Fluxer](https://fluxer.gg/yy6SRDqI) ou use o
+Fale com a equipe em privado pelo [Fluxer](https://attcommunity.xyz/#entrar) ou use o
 [relato privado de vulnerabilidades](https://github.com/ATT-Community/SiteATT/security/advisories/new) do GitHub.
 
 ## 📄 Licença

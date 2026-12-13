@@ -72,7 +72,7 @@
     }
     nav a:hover { color: var(--green); text-decoration: none; }
 
-    /* Barra de atalhos: GitHub e Fluxer (só botões, sem campos de digitação) */
+    /* Barra de atalhos: Git e Fluxer (só botões, sem campos de digitação) */
     .jump {
       display: flex;
       gap: 0.5rem;
@@ -235,6 +235,11 @@
     }
     .card p { color: var(--muted); font-size: 0.92rem; }
 
+    .card ol { color: var(--muted); font-size: 0.92rem; margin: 0.6rem 0 0 1.4rem; }
+    .card li { margin-bottom: 0.3rem; }
+    .card code { color: var(--text); font-family: inherit; overflow-wrap: anywhere; }
+    section, .card { scroll-margin-top: 5rem; }
+
     .steps {
       counter-reset: step;
       list-style: none;
@@ -299,13 +304,14 @@
         ATT
       </a>
       <nav>
+        <a href="#novidades">novidades</a>
         <a href="#sobre">sobre</a>
         <a href="#porque">por que entrar</a>
         <a href="#como">como funciona</a>
       </nav>
       <div class="jump">
-        <a href="https://github.com/ATT-Community" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://fluxer.gg/yy6SRDqI" target="_blank" rel="noopener">Fluxer</a>
+        <a href="https://git.attcommunity.xyz/" target="_blank" rel="noopener">Git</a>
+        <a href="#entrar">Fluxer</a>
       </div>
     </div>
   </header>
@@ -322,7 +328,7 @@
           software livre, no seu ritmo.
         </p>
         <div class="actions">
-          <a class="btn solid" href="https://fluxer.gg/yy6SRDqI" target="_blank" rel="noopener">
+          <a class="btn solid" href="#entrar">
             &gt;_ entrar no servidor
           </a>
           <a class="btn" href="#como">como funciona</a>
@@ -330,6 +336,38 @@
         <p class="hint">Gratuito. Aberto a quem está começando e a quem já programa há anos.</p>
       </div>
     </div>
+
+    <section id="novidades">
+      <div class="container">
+        <p class="eyebrow">novidades</p>
+        <h2>Agora em casa própria</h2>
+        <p class="lead">
+          O chat e o Git da ATT agora rodam no nosso próprio servidor, com software livre.
+        </p>
+        <div class="cards">
+          <div class="card" id="entrar">
+            <div class="icon">&gt;_</div>
+            <h3>Fluxer próprio</h3>
+            <p>Nosso chat mudou de endereço. O acesso é só pelo app:</p>
+            <ol>
+              <li>Baixe o app em <a href="https://fluxer.com/download" target="_blank" rel="noopener">fluxer.com/download</a>.</li>
+              <li>Na tela de login, troque a instância para <code>fl.attcommunity.xyz</code>.</li>
+              <li>Crie sua conta e aguarde a aprovação da equipe.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <div class="icon">{ }</div>
+            <h3>Git próprio</h3>
+            <p>Um Forgejo para hospedar os projetos da comunidade, com acesso por HTTPS e SSH:</p>
+            <ol>
+              <li>Peça sua conta em <a href="https://git.attcommunity.xyz/user/sign_up" target="_blank" rel="noopener">git.attcommunity.xyz</a>.</li>
+              <li>Aguarde a aprovação da equipe.</li>
+              <li>Cada conta tem 300 MB para seus repositórios.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section id="sobre">
       <div class="container">
@@ -385,7 +423,7 @@
           <li>
             <div>
               <h3>Entre no servidor</h3>
-              <p>Clique em <em>entrar</em> e abra o convite no Fluxer. Leia as regras e apresente-se.</p>
+              <p>Crie sua conta pelo app do Fluxer (<a href="#entrar">veja como</a>). Depois da aprovação, leia as regras e apresente-se.</p>
             </div>
           </li>
           <li>
@@ -411,10 +449,10 @@
         <p class="lead">
           Não precisa ser expert. Só precisa estar disposto a aprender e a ajudar.
         </p>
-        <a class="btn solid" href="https://fluxer.gg/yy6SRDqI" target="_blank" rel="noopener">
+        <a class="btn solid" href="#entrar">
           &gt;_ entrar agora
         </a>
-        <p class="hint">fluxer.gg/yy6SRDqI</p>
+        <p class="hint">servidor: fl.attcommunity.xyz</p>
       </div>
     </section>
 
@@ -424,10 +462,9 @@
     <div class="container">
       <p>
         ATT - Async Task Terminal &middot; código livre &middot;
+        <a href="https://git.attcommunity.xyz/" target="_blank" rel="noopener">git.attcommunity.xyz</a> &middot;
         <a href="https://github.com/ATT-Community" target="_blank" rel="noopener">GitHub</a> &middot;
-        <a href="https://github.com/ATT-Community" target="_blank" rel="noopener">github.com/ATT-Community</a> &middot;
-        <a href="https://fluxer.gg/yy6SRDqI" target="_blank" rel="noopener">Fluxer</a> &middot;
-        <a href="https://fluxer.attcommunity.xyz/" target="_blank" rel="noopener">fluxer.attcommunity.xyz</a>
+        <a href="#entrar">Fluxer</a>
       </p>
     </div>
   </footer>
